@@ -173,39 +173,39 @@ export const featuredProjects = [
     ],
   },
   {
-    title: 'Agent Skill Installer',
+    title: 'Agent Stuff Installer',
     tag: 'Open source - Python',
     logo: {initials: 'ASI'},
     screenshots: [
       {
-        src: '/img/projects/agent-skill-installer/ui-install.png',
-        previewSize: '1359x987',
-        fullSrc: '/img/projects/agent-skill-installer/ui-install.png',
-        fullSize: '1359x987',
-        alt: 'Agent Skill Installer interactive source picker',
+        src: '/img/projects/asi/ui-install.png',
+        previewSize: '1312x1100',
+        fullSrc: '/img/projects/asi/ui-install.png',
+        fullSize: '1312x1100',
+        alt: 'Agent Stuff Installer interactive source picker',
         fit: 'contain',
       },
     ],
     screenshotLayout: 'wide',
     tagline:
-      'Pleasant installs for Codex and Claude Code skills from GitHub, PyPI, local checkouts, and wheel files.',
+      'Install skills and tools for coding agents.',
     description:
-      'Agent Skill Installer is a small Python tool for installing Codex and Claude Code skills from GitHub, PyPI, local checkouts, or local wheel files. It supports global and repository-specific installs, writes discoverability blocks, records enough install state to safely upgrade or uninstall what it owns, and validates agent-specific installer metadata.',
+      'Use the asi command to install skills for Codex and Claude Code from GitHub, PyPI, local directories, or wheels. Preview changes, install globally or in a project, and list or remove managed skills. Support for Gemini CLI and Antigravity is experimental.',
     stats: [
       {
         label: 'PyPI package',
-        value: 'agent-skill-installer',
+        value: 'asi-tool',
         badge: {
-          src: 'https://img.shields.io/pypi/v/agent-skill-installer?style=flat&logo=pypi&label=pypi',
-          href: 'https://pypi.org/project/agent-skill-installer/',
+          src: 'https://img.shields.io/pypi/v/asi-tool?style=flat&logo=pypi&label=pypi',
+          href: 'https://pypi.org/project/asi-tool/',
         },
       },
       {
         type: 'github-stars',
         label: 'GitHub stars',
         badge: {
-          src: 'https://img.shields.io/github/stars/omry/agent-skill-installer?style=flat&logo=github&label=stars',
-          href: 'https://github.com/omry/agent-skill-installer/stargazers',
+          src: 'https://img.shields.io/github/stars/omry/asi?style=flat&logo=github&label=stars',
+          href: 'https://github.com/omry/asi/stargazers',
         },
       },
     ],
@@ -213,11 +213,11 @@ export const featuredProjects = [
       {
         type: 'website',
         label: 'Blog',
-        href: '/blog/introducing-agent-skill-installer/',
+        href: '/blog/agent-stuff-installer/',
       },
-      {type: 'github', label: 'GitHub', href: 'https://github.com/omry/agent-skill-installer'},
-      {type: 'package', label: 'PyPI', href: 'https://pypi.org/project/agent-skill-installer/'},
-      {type: 'docs', label: 'Docs', href: 'https://github.com/omry/agent-skill-installer#readme'},
+      {type: 'github', label: 'GitHub', href: 'https://github.com/omry/asi'},
+      {type: 'package', label: 'PyPI', href: 'https://pypi.org/project/asi-tool/'},
+      {type: 'docs', label: 'Docs', href: 'https://github.com/omry/asi/blob/main/docs/installing-skills.md'},
     ],
   },
   {
