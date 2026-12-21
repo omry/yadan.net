@@ -1,0 +1,41 @@
+{
+  "payload_version": 1,
+  "beat_id": "shot-power",
+  "duration_ms": 5500,
+  "viewport": {
+    "width": 1920,
+    "height": 1080,
+    "device_scale_factor": 1.0
+  },
+  "initial_state": "power-in",
+  "initial_pointer": {
+    "x": 0.0,
+    "y": 0.0,
+    "visible": false
+  },
+  "initial_display_url": null,
+  "animation_policies": {
+    "pointer": "pointer-v1",
+    "typing": "natural-v1"
+  },
+  "events": [
+    {
+      "kind": "clip",
+      "action_id": "power",
+      "at_ms": 0,
+      "end_ms": 5500,
+      "asset": "power",
+      "trim_start_ms": 0,
+      "trim_end_ms": 5500,
+      "has_audio": false
+    },
+    {
+      "kind": "state",
+      "action_id": "power",
+      "at_ms": 5500,
+      "end_ms": 5500,
+      "asset": "power-out",
+      "transition": "cut"
+    }
+  ]
+}

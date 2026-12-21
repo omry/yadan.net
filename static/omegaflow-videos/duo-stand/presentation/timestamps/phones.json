@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "take_id": "phones",
+  "duration_ms": 7000,
+  "members": [
+    {
+      "beat_id": "phones",
+      "text_start": 0,
+      "text_end": 105,
+      "source_start_ms": 0,
+      "source_end_ms": 7000
+    }
+  ],
+  "words": [],
+  "anchors": [],
+  "waits": []
+}

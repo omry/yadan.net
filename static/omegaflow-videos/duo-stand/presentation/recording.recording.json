@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "recording": "duo-stand",
+  "capture_fingerprint": "fa9586f4d0031f00d059b5aaff53e00c711984842fb0a105f6999a43fb8cb979",
+  "presentation_fingerprint": "ac3cdbc66454462f2788c57a625d23c1856e496ce319dc7a1aeb706be4686f16",
+  "dependencies": [],
+  "versions": {
+    "omegaflow": "0.9.0",
+    "blender": "5.2.2"
+  },
+  "warnings": []
+}

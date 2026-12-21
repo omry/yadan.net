@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "take_id": "power",
+  "duration_ms": 5500,
+  "members": [
+    {
+      "beat_id": "power",
+      "text_start": 0,
+      "text_end": 80,
+      "source_start_ms": 0,
+      "source_end_ms": 5500
+    }
+  ],
+  "words": [],
+  "anchors": [],
+  "waits": []
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "take_id": "work",
+  "duration_ms": 7000,
+  "members": [
+    {
+      "beat_id": "work",
+      "text_start": 0,
+      "text_end": 106,
+      "source_start_ms": 0,
+      "source_end_ms": 7000
+    }
+  ],
+  "words": [],
+  "anchors": [],
+  "waits": []
+}

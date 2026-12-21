@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "recording": "duo-stand",
+  "duration_ms": 110500,
+  "takes": [
+    {
+      "id": "wake",
+      "src": "audio/wake.mp3",
+      "source_start_ms": 0,
+      "source_end_ms": 5500,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/wake.json",
+      "members": [
+        {
+          "beat_id": "wake",
+          "text": "My old phone stand was fine. Until I opened my Duo.",
+          "text_start": 0,
+          "text_end": 51
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "src": "audio/open.mp3",
+      "source_start_ms": 5500,
+      "source_end_ms": 12500,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/open.json",
+      "members": [
+        {
+          "beat_id": "open",
+          "text": "The screen sagged. And a tap over here, right at the far edge, could tip the whole thing sideways.",
+          "text_start": 0,
+          "text_end": 98
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "src": "audio/work.mp3",
+      "source_start_ms": 12500,
+      "source_end_ms": 19500,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/work.json",
+      "members": [
+        {
+          "beat_id": "work",
+          "text": "I wanted to change one line of code, see the result beside it, and tap that corner without thinking twice.",
+          "text_start": 0,
+          "text_end": 106
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "src": "audio/weight.mp3",
+      "source_start_ms": 19500,
+      "source_end_ms": 28000,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/weight.json",
+      "members": [
+        {
+          "beat_id": "weight",
+          "text": "So I started at the bottom. Three steel plates sit on a stainless floor. If it feels too heavy, I can trade a plate for a spacer.",
+          "text_start": 0,
+          "text_end": 129
+        }
+      ]
+    },
+    {
+      "id": "adjust",
+      "src": "audio/adjust.mp3",
+      "source_start_ms": 28000,
+      "source_end_ms": 35500,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/adjust.json",
+      "members": [
+        {
+          "beat_id": "adjust",
+          "text": "Up top, two little shelves take the load. They move in five millimeter steps. Both at the top for the Duo.",
+          "text_start": 0,
+          "text_end": 106
+        }
+      ]
+    },
+    {
+      "id": "phones",
+      "src": "audio/phones.mp3",
+      "source_start_ms": 35500,
+      "source_end_ms": 42500,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/phones.json",
+      "members": [
+        {
+          "beat_id": "phones",
+          "text": "But say a friend needs a charge. I can set each side to a different height, and now there's room for two.",
+          "text_start": 0,
+          "text_end": 105
+        }
+      ]
+    },
+    {
+      "id": "inserts",
+      "src": "audio/inserts.mp3",
+      "source_start_ms": 42500,
+      "source_end_ms": 51000,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/inserts.json",
+      "members": [
+        {
+          "beat_id": "inserts",
+          "text": "Here's the trick. Where the second charger goes, the open Duo has glass. So I swap in a blank that sits just below it.",
+          "text_start": 0,
+          "text_end": 118
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "src": "audio/base.mp3",
+      "source_start_ms": 51000,
+      "source_end_ms": 59000,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/base.json",
+      "members": [
+        {
+          "beat_id": "base",
+          "text": "I'd start with one charger. Add another down here for earbuds, or leave them all out. The stand still has a job.",
+          "text_start": 0,
+          "text_end": 112
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "src": "audio/power.mp3",
+      "source_start_ms": 59000,
+      "source_end_ms": 64500,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/power.json",
+      "members": [
+        {
+          "beat_id": "power",
+          "text": "The cable goes out the back. The laptop plugs straight into the desktop charger.",
+          "text_start": 0,
+          "text_end": 80
+        }
+      ]
+    },
+    {
+      "id": "frame",
+      "src": "audio/frame.mp3",
+      "source_start_ms": 64500,
+      "source_end_ms": 73000,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/frame.json",
+      "members": [
+        {
+          "beat_id": "frame",
+          "text": "And if the magnets are enough? Fold the shelves. Undo two screws. The whole frame comes off. But I know what happens to loose parts.",
+          "text_start": 0,
+          "text_end": 132
+        }
+      ]
+    },
+    {
+      "id": "park",
+      "src": "audio/park.mp3",
+      "source_start_ms": 73000,
+      "source_end_ms": 80000,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/park.json",
+      "members": [
+        {
+          "beat_id": "park",
+          "text": "So it goes right back on. Upside down. Same two holes. Even the thumbscrews stay with it.",
+          "text_start": 0,
+          "text_end": 89
+        }
+      ]
+    },
+    {
+      "id": "tilt",
+      "src": "audio/tilt.mp3",
+      "source_start_ms": 80000,
+      "source_end_ms": 87000,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/tilt.json",
+      "members": [
+        {
+          "beat_id": "tilt",
+          "text": "When the code finally works, I like to lean back and read. From upright, through sixty degrees, down to twenty.",
+          "text_start": 0,
+          "text_end": 111
+        }
+      ]
+    },
+    {
+      "id": "flat",
+      "src": "audio/flat.mp3",
+      "source_start_ms": 87000,
+      "source_end_ms": 93000,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/flat.json",
+      "members": [
+        {
+          "beat_id": "flat",
+          "text": "Then another idea hits. Clear the base, fold the arms, and lay the screen flat.",
+          "text_start": 0,
+          "text_end": 79
+        }
+      ]
+    },
+    {
+      "id": "sketch",
+      "src": "audio/sketch.mp3",
+      "source_start_ms": 93000,
+      "source_end_ms": 97500,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/sketch.json",
+      "members": [
+        {
+          "beat_id": "sketch",
+          "text": "Now I can sketch the next version. Right on the stand.",
+          "text_start": 0,
+          "text_end": 54
+        }
+      ]
+    },
+    {
+      "id": "face",
+      "src": "audio/face.mp3",
+      "source_start_ms": 97500,
+      "source_end_ms": 103500,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/face.json",
+      "members": [
+        {
+          "beat_id": "face",
+          "text": "The little aluminum face? That solves absolutely nothing. I'm keeping it.",
+          "text_start": 0,
+          "text_end": 73
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "src": "audio/end.mp3",
+      "source_start_ms": 103500,
+      "source_end_ms": 110500,
+      "playback_src": null,
+      "playback_start_ms": null,
+      "playback_end_ms": null,
+      "timestamps": "timestamps/end.json",
+      "members": [
+        {
+          "beat_id": "end",
+          "text": "As for that tap? That's the first thing I'll test on the prototype.",
+          "text_start": 0,
+          "text_end": 67
+        }
+      ]
+    }
+  ]
+}

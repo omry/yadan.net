@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "take_id": "flat",
+  "duration_ms": 6000,
+  "members": [
+    {
+      "beat_id": "flat",
+      "text_start": 0,
+      "text_end": 79,
+      "source_start_ms": 0,
+      "source_end_ms": 6000
+    }
+  ],
+  "words": [],
+  "anchors": [],
+  "waits": []
+}

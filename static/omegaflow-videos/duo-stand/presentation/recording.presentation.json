@@ -1,0 +1,812 @@
+{
+  "manifest_version": 1,
+  "recording": {
+    "id": "duo-stand",
+    "title": "One tap  /  Duo stand",
+    "duration_ms": 110500
+  },
+  "renderers": {
+    "browser": {
+      "payload_version": 1
+    }
+  },
+  "presentation": {
+    "guided": false,
+    "pane_chrome": {
+      "style": "none"
+    },
+    "browser": {
+      "window": {
+        "mode": "none",
+        "theme": "kde-breeze",
+        "title": null,
+        "opening_transition": "cut"
+      },
+      "chrome": {
+        "mode": "hidden"
+      }
+    }
+  },
+  "audio": {
+    "metadata": "audio.json",
+    "intervals": [
+      {
+        "presentation_start_ms": 0,
+        "presentation_end_ms": 110500,
+        "source_start_ms": 0,
+        "source_end_ms": 110500
+      }
+    ]
+  },
+  "signatures": "signatures.json",
+  "assets": {
+    "wake-in": {
+      "path": "media/wake-in.webp",
+      "media_type": "image/webp"
+    },
+    "wake": {
+      "path": "media/wake.mp4",
+      "media_type": "video/mp4"
+    },
+    "wake-out": {
+      "path": "media/wake-out.webp",
+      "media_type": "image/webp"
+    },
+    "open-in": {
+      "path": "media/open-in.webp",
+      "media_type": "image/webp"
+    },
+    "open": {
+      "path": "media/open.mp4",
+      "media_type": "video/mp4"
+    },
+    "open-out": {
+      "path": "media/open-out.webp",
+      "media_type": "image/webp"
+    },
+    "work-in": {
+      "path": "media/work-in.webp",
+      "media_type": "image/webp"
+    },
+    "work": {
+      "path": "media/work.mp4",
+      "media_type": "video/mp4"
+    },
+    "work-out": {
+      "path": "media/work-out.webp",
+      "media_type": "image/webp"
+    },
+    "weight-in": {
+      "path": "media/weight-in.webp",
+      "media_type": "image/webp"
+    },
+    "weight": {
+      "path": "media/weight.mp4",
+      "media_type": "video/mp4"
+    },
+    "weight-out": {
+      "path": "media/weight-out.webp",
+      "media_type": "image/webp"
+    },
+    "adjust-in": {
+      "path": "media/adjust-in.webp",
+      "media_type": "image/webp"
+    },
+    "adjust": {
+      "path": "media/adjust.mp4",
+      "media_type": "video/mp4"
+    },
+    "adjust-out": {
+      "path": "media/adjust-out.webp",
+      "media_type": "image/webp"
+    },
+    "phones-in": {
+      "path": "media/phones-in.webp",
+      "media_type": "image/webp"
+    },
+    "phones": {
+      "path": "media/phones.mp4",
+      "media_type": "video/mp4"
+    },
+    "phones-out": {
+      "path": "media/phones-out.webp",
+      "media_type": "image/webp"
+    },
+    "inserts-in": {
+      "path": "media/inserts-in.webp",
+      "media_type": "image/webp"
+    },
+    "inserts": {
+      "path": "media/inserts.mp4",
+      "media_type": "video/mp4"
+    },
+    "inserts-out": {
+      "path": "media/inserts-out.webp",
+      "media_type": "image/webp"
+    },
+    "base-in": {
+      "path": "media/base-in.webp",
+      "media_type": "image/webp"
+    },
+    "base": {
+      "path": "media/base.mp4",
+      "media_type": "video/mp4"
+    },
+    "base-out": {
+      "path": "media/base-out.webp",
+      "media_type": "image/webp"
+    },
+    "power-in": {
+      "path": "media/power-in.webp",
+      "media_type": "image/webp"
+    },
+    "power": {
+      "path": "media/power.mp4",
+      "media_type": "video/mp4"
+    },
+    "power-out": {
+      "path": "media/power-out.webp",
+      "media_type": "image/webp"
+    },
+    "frame-in": {
+      "path": "media/frame-in.webp",
+      "media_type": "image/webp"
+    },
+    "frame": {
+      "path": "media/frame.mp4",
+      "media_type": "video/mp4"
+    },
+    "frame-out": {
+      "path": "media/frame-out.webp",
+      "media_type": "image/webp"
+    },
+    "park-in": {
+      "path": "media/park-in.webp",
+      "media_type": "image/webp"
+    },
+    "park": {
+      "path": "media/park.mp4",
+      "media_type": "video/mp4"
+    },
+    "park-out": {
+      "path": "media/park-out.webp",
+      "media_type": "image/webp"
+    },
+    "tilt-in": {
+      "path": "media/tilt-in.webp",
+      "media_type": "image/webp"
+    },
+    "tilt": {
+      "path": "media/tilt.mp4",
+      "media_type": "video/mp4"
+    },
+    "tilt-out": {
+      "path": "media/tilt-out.webp",
+      "media_type": "image/webp"
+    },
+    "flat-in": {
+      "path": "media/flat-in.webp",
+      "media_type": "image/webp"
+    },
+    "flat": {
+      "path": "media/flat.mp4",
+      "media_type": "video/mp4"
+    },
+    "flat-out": {
+      "path": "media/flat-out.webp",
+      "media_type": "image/webp"
+    },
+    "sketch-in": {
+      "path": "media/sketch-in.webp",
+      "media_type": "image/webp"
+    },
+    "sketch": {
+      "path": "media/sketch.mp4",
+      "media_type": "video/mp4"
+    },
+    "sketch-out": {
+      "path": "media/sketch-out.webp",
+      "media_type": "image/webp"
+    },
+    "face-in": {
+      "path": "media/face-in.webp",
+      "media_type": "image/webp"
+    },
+    "face": {
+      "path": "media/face.mp4",
+      "media_type": "video/mp4"
+    },
+    "face-out": {
+      "path": "media/face-out.webp",
+      "media_type": "image/webp"
+    },
+    "end-in": {
+      "path": "media/end-in.webp",
+      "media_type": "image/webp"
+    },
+    "end": {
+      "path": "media/end.mp4",
+      "media_type": "video/mp4"
+    },
+    "end-out": {
+      "path": "media/end-out.webp",
+      "media_type": "image/webp"
+    }
+  },
+  "panes": [
+    {
+      "id": "film",
+      "title": {
+        "visible": false,
+        "text": null,
+        "alignment_x": "right",
+        "alignment_y": "top",
+        "position_x": "0.25rem",
+        "position_y": "0.25rem"
+      },
+      "renderer": "browser"
+    }
+  ],
+  "beats": [
+    {
+      "id": "wake",
+      "heading": "One tap",
+      "offset_ms": 0,
+      "duration_ms": 5500,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-wake",
+              "offset_ms": 0,
+              "duration_ms": 5500,
+              "payload": "beats/wake.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "open",
+      "heading": "Twice the screen",
+      "offset_ms": 5500,
+      "duration_ms": 7000,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-open",
+              "offset_ms": 0,
+              "duration_ms": 7000,
+              "payload": "beats/open.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "work",
+      "heading": "The desk test",
+      "offset_ms": 12500,
+      "duration_ms": 7000,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-work",
+              "offset_ms": 0,
+              "duration_ms": 7000,
+              "payload": "beats/work.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "weight",
+      "heading": "Start at the bottom",
+      "offset_ms": 19500,
+      "duration_ms": 8500,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-weight",
+              "offset_ms": 0,
+              "duration_ms": 8500,
+              "payload": "beats/weight.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "adjust",
+      "heading": "Reach the corners",
+      "offset_ms": 28000,
+      "duration_ms": 7500,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-adjust",
+              "offset_ms": 0,
+              "duration_ms": 7500,
+              "payload": "beats/adjust.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "phones",
+      "heading": "A second phone",
+      "offset_ms": 35500,
+      "duration_ms": 7000,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-phones",
+              "offset_ms": 0,
+              "duration_ms": 7000,
+              "payload": "beats/phones.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "inserts",
+      "heading": "Leave a space",
+      "offset_ms": 42500,
+      "duration_ms": 8500,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-inserts",
+              "offset_ms": 0,
+              "duration_ms": 8500,
+              "payload": "beats/inserts.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "base",
+      "heading": "Power, your way",
+      "offset_ms": 51000,
+      "duration_ms": 8000,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-base",
+              "offset_ms": 0,
+              "duration_ms": 8000,
+              "payload": "beats/base.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "power",
+      "heading": "The clear desk",
+      "offset_ms": 59000,
+      "duration_ms": 5500,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-power",
+              "offset_ms": 0,
+              "duration_ms": 5500,
+              "payload": "beats/power.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "frame",
+      "heading": "Where do the parts go?",
+      "offset_ms": 64500,
+      "duration_ms": 8500,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-frame",
+              "offset_ms": 0,
+              "duration_ms": 8500,
+              "payload": "beats/frame.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "park",
+      "heading": "Right where you left them",
+      "offset_ms": 73000,
+      "duration_ms": 7000,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-park",
+              "offset_ms": 0,
+              "duration_ms": 7000,
+              "payload": "beats/park.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "tilt",
+      "heading": "The day slows down",
+      "offset_ms": 80000,
+      "duration_ms": 7000,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-tilt",
+              "offset_ms": 0,
+              "duration_ms": 7000,
+              "payload": "beats/tilt.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "flat",
+      "heading": "One last idea",
+      "offset_ms": 87000,
+      "duration_ms": 6000,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-flat",
+              "offset_ms": 0,
+              "duration_ms": 6000,
+              "payload": "beats/flat.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "sketch",
+      "heading": "The next version",
+      "offset_ms": 93000,
+      "duration_ms": 4500,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-sketch",
+              "offset_ms": 0,
+              "duration_ms": 4500,
+              "payload": "beats/sketch.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "face",
+      "heading": "A little company",
+      "offset_ms": 97500,
+      "duration_ms": 6000,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-face",
+              "offset_ms": 0,
+              "duration_ms": 6000,
+              "payload": "beats/face.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    },
+    {
+      "id": "end",
+      "heading": "Duo stand",
+      "offset_ms": 103500,
+      "duration_ms": 7000,
+      "layout": {
+        "areas": [
+          [
+            "film"
+          ]
+        ]
+      },
+      "pane_tracks": [
+        {
+          "pane_id": "film",
+          "initial": "first",
+          "beats": [
+            {
+              "id": "shot-end",
+              "offset_ms": 0,
+              "duration_ms": 7000,
+              "payload": "beats/end.browser.json",
+              "transition": {
+                "kind": "cut",
+                "duration_ms": 0
+              },
+              "browser": null
+            }
+          ]
+        }
+      ],
+      "guide": null,
+      "player": null,
+      "transition_in": null
+    }
+  ]
+}

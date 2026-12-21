@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "take_id": "weight",
+  "duration_ms": 8500,
+  "members": [
+    {
+      "beat_id": "weight",
+      "text_start": 0,
+      "text_end": 129,
+      "source_start_ms": 0,
+      "source_end_ms": 8500
+    }
+  ],
+  "words": [],
+  "anchors": [],
+  "waits": []
+}

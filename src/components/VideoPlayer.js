@@ -4,6 +4,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 export default function VideoPlayer({
   autoplay,
   manifest,
+  player = '/cast-player.html',
   title,
   intro,
   introSegment,
@@ -11,7 +12,7 @@ export default function VideoPlayer({
   layout,
 }) {
   const manifestSrc = useBaseUrl(manifest);
-  const playerSrc = useBaseUrl('/cast-player.html');
+  const playerSrc = useBaseUrl(player);
   const embedScriptSrc = useBaseUrl('/cast-player-embed.js');
 
   useEffect(() => {

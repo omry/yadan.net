@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "take_id": "inserts",
+  "duration_ms": 8500,
+  "members": [
+    {
+      "beat_id": "inserts",
+      "text_start": 0,
+      "text_end": 118,
+      "source_start_ms": 0,
+      "source_end_ms": 8500
+    }
+  ],
+  "words": [],
+  "anchors": [],
+  "waits": []
+}

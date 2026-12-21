@@ -12,6 +12,25 @@
   background: var(--site-card-bg);
 }
 
+.experiment + .experiment {
+  margin-top: 1.5rem;
+}
+
+.film {
+  max-width: 64rem;
+}
+
+.film :global(cast-player-embed),
+.film :global(iframe) {
+  aspect-ratio: auto;
+  height: calc(min(64rem, 100vw - var(--site-content-gutter)) * 0.5625 + 7rem);
+}
+
+.film p {
+  max-width: 46rem;
+  color: var(--site-lede);
+}
+
 .experiment p {
   color: var(--site-lede);
   line-height: 1.65;

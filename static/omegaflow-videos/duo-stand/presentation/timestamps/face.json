@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "take_id": "face",
+  "duration_ms": 6000,
+  "members": [
+    {
+      "beat_id": "face",
+      "text_start": 0,
+      "text_end": 73,
+      "source_start_ms": 0,
+      "source_end_ms": 6000
+    }
+  ],
+  "words": [],
+  "anchors": [],
+  "waits": []
+}
