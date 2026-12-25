@@ -6,7 +6,7 @@ input[type=password]{box-sizing:border-box;width:100%;min-height:46px;font:inher
 </style></head><body><form id="f" hidden><h1>Password needed</h1><label>Password<input id="p" type="password" autocomplete="current-password" required></label><label class="row"><input id="r" type="checkbox">Remember on this device</label><button id="b">Open</button><p id="say" role="alert"></p></form>
 <script>
 // The pages, pictures and 3D files are stored encrypted in another repository, at DATA. The password is turned into a key here and is never sent anywhere.
-(()=>{const $=i=>document.getElementById(i),SALT='b3c7e6df8752f7b39dd588d27f12edd8',ROUNDS=600000,DIR='',DATA='https://omry.github.io/construction-site-3d/',KEEP='site-key-'+SALT,say=t=>{$('say').textContent=t},hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''),un=h=>new Uint8Array(h.match(/../g).map(x=>parseInt(x,16)));let key;
+(()=>{const $=i=>document.getElementById(i),SALT='b3c7e6df8752f7b39dd588d27f12edd8',ROUNDS=600000,DIR='2026-12-25/',DATA='https://omry.github.io/ponderosa-3d/',KEEP='site-key-'+SALT,say=t=>{$('say').textContent=t},hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''),un=h=>new Uint8Array(h.match(/../g).map(x=>parseInt(x,16)));let key;
 const load=window.fetch.bind(window);window.fetch=(u,o)=>load(new URL(u,DATA+DIR),o); // files are named from this page's folder, links are not
 const get=s=>{try{return s.getItem(KEEP)}catch{}},put=(s,v)=>{try{v?s.setItem(KEEP,v):s.removeItem(KEEP)}catch{}};
 const open=async(name,data)=>crypto.subtle.decrypt({name:'AES-GCM',iv:data.slice(0,12),additionalData:new TextEncoder().encode(DIR+name)},key,data.slice(12));
